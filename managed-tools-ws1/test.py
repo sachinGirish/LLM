@@ -39,3 +39,4 @@ print("=== Complete Travel Planning Conversation ===")
 print_conversation(assistant.messages)
 print_conversation(assistant.messages)
 
+print_conversation(assistant.messa
