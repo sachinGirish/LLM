@@ -5,7 +5,7 @@ from langchain.tools import tool
 def calculate_total_cost(
     price_per_night: float, num_nights: int, tax_rate: float = 0.05
 ) -> str:
-    """Calculate total hotel cost including taxes.
+    """ Calculate total hotel cost including taxes.
 
     Args:
         price_per_night: Hotel rate per night
